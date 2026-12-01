@@ -7,10 +7,9 @@ result as an `.xpi`. It then gets the add-on into Firefox in one of three ways:
 signed by Mozilla through addons.mozilla.org (AMO), installed unsigned into a Firefox
 build that allows it, or loaded temporarily.
 
-It is the Firefox engine of [viaduct](https://github.com/magicelk235/Viaduct-CLI), which runs
-it when you pass `--browser firefox`. The Safari engine is
-[aqueduct](https://github.com/magicelk235/Aqueduct). lavaduct takes the same inputs and most
-of the same flags.
+lavaduct is a standalone command-line tool. It is also the engine behind the
+[Lavaduct app](https://github.com/Wodiom/Lavaduct-app) for Windows, Linux and macOS, which
+does the same conversion and install without a terminal.
 
 ## Requirements
 
@@ -21,7 +20,7 @@ of the same flags.
 ## Install
 
 ```
-npm install -g @magicelk235/lavaduct
+npm install -g @wodiom/lavaduct
 ```
 
 To run it from a checkout instead:

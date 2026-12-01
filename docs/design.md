@@ -24,7 +24,7 @@ These stay out of the CLI, as they do for Safari, and belong to an app later:
 
 ## Package and runtime
 
-- npm package `@magicelk235/lavaduct`, binary `lavaduct`.
+- npm package `@wodiom/lavaduct`, binary `lavaduct`.
 - TypeScript compiled to ESM. Node 22.13 or newer, for the global `WebSocket` and `node:sqlite`.
 - No runtime dependencies. `@mdn/browser-compat-data` is a dev dependency used only to generate the compatibility table at build time.
 - All child processes go through one `run()` wrapper in `src/util.ts`, as in viaduct-cli. Anything OS specific lives under `src/firefox/platform/`.
